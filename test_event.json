@@ -1,0 +1,9 @@
+{
+  "nombre_usuario": "Marcos",
+  "alarma_activada": "si",
+  "id_central": "AA001",
+  "id_transmisor": "AA0011",
+  "email": "marcos@ejemplo.com",
+  "temp_set": 25.0,
+  "temp_actual": 27.5
+}
